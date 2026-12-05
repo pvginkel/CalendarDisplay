@@ -14,7 +14,6 @@
 # this repo writes into esp-libs.
 repos:
   - url: https://github.com/pvginkel/esp-libs
-    shared: true
 
 capabilities:
   github: rw
